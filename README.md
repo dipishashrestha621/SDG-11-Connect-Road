@@ -61,6 +61,14 @@ Publish from the `main` branch and `/ (root)` in repository Settings → Pages. 
 - **Repository:** [https://github.com/romanshadevi433-ux/SDG-11-Connect-Road]
 - **Live website:** [https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/]
 
+
+## Google Lighthouse Report
+
+The following screenshot shows the Lighthouse performance and quality audit of the Thimi Road Connect website.
+
+![Google Lighthouse Report](screenshots/lighthouse.png)
+
+
 ## Testing and submission checklist
 
 - [ ] Add at least 15 genuine road-condition records.
@@ -73,6 +81,8 @@ Publish from the `main` branch and `/ (root)` in repository Settings → Pages. 
 - [ ] Complete `NETWORK.md` with actual DevTools and `nslookup` evidence.
 - [ ] Keep at least 12 meaningful commits across at least five different days, as suggested by the assignment.
 - [ ] Complete `AI_LOG.md` and practise explaining the code for the viva.
+
+
 
 ## Conclusion
 

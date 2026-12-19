@@ -35,8 +35,8 @@ const getCondition = (record) => {
   const severity = String(record.severity || "").toLowerCase();
 
   if (severity === "high") return "Good";
-  if (severity === "medium") return "Fair";
-  if (severity === "low") return "Severe";
+  if (severity === "medium") return "Damaged";
+  if (severity === "low") return "Severely Damaged";
 
   return "Unknown";
 };
