@@ -1,1 +1,168 @@
-[]
+
+[
+  {
+    "id": 1,
+    "name": "Harish Shrestha",
+    "tole": "Naya Basti",
+    "road_condition": "Poor",
+    "potholes": "Yes",
+    "drainage": "Poor",
+    "streetlight": "Available",
+    "safety": "Low",
+    "suggestion": "Repair potholes and improve drainage."
+  },
+  {
+    "id": 2,
+    "name": "Pratik Thapa",
+    "tole": "Madhyapur Hosptal",
+    "road_condition": "Good",
+    "potholes": "No",
+    "drainage": "Good",
+    "streetlight": "Available",
+    "safety": "High",
+    "suggestion": "Maintain the current road condition."
+  },
+  {
+    "id": 3,
+    "name": "Sita Gurung",
+    "tole": "Tarkari Bazar",
+    "road_condition": "Poor",
+    "potholes": "Yes",
+    "drainage": "Poor",
+    "streetlight": "Available",
+    "safety": "Low",
+    "suggestion": "Fill potholes,improve road maintenance and safety should be prioritized."
+  },
+  {
+    "id": 4,
+    "name": "Ramesh Karki",
+    "tole": "Chakhu Phaat",
+    "road_condition": "Poor",
+    "potholes": "Yes",
+    "drainage": "Poor",
+    "streetlight": "Available",
+    "safety": "Low",
+    "suggestion": "Install streetlights,repair damaged roads and safety should be prioritized."
+  },
+  {
+    "id": 5,
+    "name": "Pratima Thapa",
+    "tole": "Madhyapur Thimi",
+    "road_condition": "Good",
+    "potholes": "No",
+    "drainage": "Good",
+    "streetlight": "Available",
+    "safety": "High",
+    "suggestion": "Keep roads clean and maintained."
+  },
+  {
+    "id": 6,
+    "name": "Sonam Lama",
+    "tole": "Balkot",
+    "road_condition": "Average",
+    "potholes": "Yes",
+    "drainage": "Average",
+    "streetlight": "Available",
+    "safety": "Medium",
+    "suggestion": "Improve street lighting and drainage."
+  },
+  {
+    "id": 7,
+    "name": "Bijay Khadka",
+    "tole": "Itta Bhatta",
+    "road_condition": "Good",
+    "potholes": "No",
+    "drainage": "Good",
+    "streetlight": "Available",
+    "safety": "Medium",
+    "suggestion": "Keep roads clean and maintained."
+  },
+  {
+    "id": 8,
+    "name": "Kanak Karki",
+    "tole": "Naya Thimi",
+    "road_condition": "Good",
+    "potholes": "No",
+    "drainage": "Good",
+    "streetlight": "Available",
+    "safety": "High",
+    "suggestion": "Continue regular road inspections."
+  },
+  {
+    "id": 9,
+    "name": "Kushal Poudel",
+    "tole": "Chardobato",
+    "road_condition": "Average",
+    "potholes": "Yes",
+    "drainage": "Medium",
+    "streetlight": "Available",
+    "safety": "Medium",
+    "suggestion": "Clean drainage systems and fill potholes."
+  },
+  {
+    "id": 10,
+    "name": "Sandesh Aryal",
+    "tole": "Law College",
+    "road_condition": "Medium",
+    "potholes": "Yes",
+    "drainage": "Average",
+    "streetlight": "Available",
+    "safety": "Medium",
+    "suggestion": "Repair roads and install streetlights."
+  },
+  {
+    "id": 11,
+    "name": "Pujan Shrestha",
+    "tole": "Micro Bus Park",
+    "road_condition": "Good",
+    "potholes": "No",
+    "drainage": "Good",
+    "streetlight": "Available",
+    "safety": "Medium",
+    "suggestion": "Maintain existing road facilities."
+  },
+  {
+    "id": 12,
+    "name": "Biplop Khadka",
+    "tole": "SS Chowk   ",
+    "road_condition": "Average",
+    "potholes": "Yes",
+    "drainage": "Poor",
+    "streetlight": "Available",
+    "safety": "Medium",
+    "suggestion": "Improve road surfaces and also improve drainage systems."
+  },
+  {
+    "id": 13,
+    "name": "Sanjay Hamal",
+    "tole": "Big Mart   ",
+    "road_condition": "Medium",
+    "potholes": "Yes",
+    "drainage": "Medium",
+    "streetlight": "Not Available",
+    "safety": "Low",
+    "suggestion": "Improve road safety and street lighting."
+  },
+  {
+    "id": 14,
+    "name": "Sangham Karki",
+    "tole": "Naya Pul",
+    "road_condition": "Good",
+    "potholes": "No",
+    "drainage": "Good",
+    "streetlight": "Available",
+    "safety": "Low",
+    "suggestion": "Continue regular maintenance."
+  },
+  {
+    "id": 15,
+    "name": "Rajesh Thapa",
+    "tole": "Sangham Chiya  ",
+    "road_condition": "Average",
+    "potholes": "Yes",
+    "drainage": "Average",
+    "streetlight": "Available",
+    "safety": "Medium",
+    "suggestion": "Repair potholes and improve drainage."
+  }
+]
