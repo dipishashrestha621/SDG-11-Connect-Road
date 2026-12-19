@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Locally collected road-condition information for Thimi Ward 3, Madhyapur Thimi, Bhaktapur.">
+  <title>Thimi Road Connect | SDG 11</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">Thimi Road Connect</a>
+      <div class="nav-links">
+        <a href="#roads">Road reports</a>
+        <a href="#about">About SDG 11</a>
+        <a href="#report">Report a problem</a>
+      </div>
+    </nav>
+    <div class="hero wrap" id="home">
+      <p class="eyebrow">SDG 11 · Sustainable Cities and Communities</p>
+      <h1>Know the roads. Improve our community.</h1>
+      <p>A local directory of observed road conditions and maintenance concerns in Thimi Ward No. 3, Madhyapur Thimi, Bhaktapur.</p>
+      <a class="primary-link" href="#roads">Explore road reports</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section wrap" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">The local issue</p>
+        <h2>Why road conditions matter</h2>
+      </div>
+      <p>Damaged road surfaces, potholes and uneven sections can make everyday travel harder for pedestrians and road users. This project records locally observed road conditions in Thimi Ward 3 to make information easier to find and help identify places that may need inspection or maintenance.</p>
+      <p class="notice"><strong>Research note:</strong> Road records and measurements must be collected and verified by the student. This starter project does not contain invented field data. Add a genuine local statistic and its source here before submission.</p>
+    </section>
+
+    <section class="section section-alt" id="roads">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Field research</p>
+          <h2>Road-condition reports</h2>
+          <p>Search, filter and sort the verified observations you add to <code>data.json</code>.</p>
+        </div>
+        <div class="controls">
+          <label>Search roads
+            <input id="searchInput" type="search" placeholder="Search road, location or damage…">
+          </label>
+          <label>Condition
+            <select id="conditionFilter">
+              <option value="all">All conditions</option>
+              <option value="Good">Good</option>
+              <option value="Fair">Fair</option>
+              <option value="Damaged">Damaged</option>
+              <option value="Severely damaged">Severely damaged</option>
+            </select>
+          </label>
+          <label>Sort by damaged length
+            <select id="sortSelect">
+              <option value="none">Default order</option>
+              <option value="asc">Shortest first</option>
+              <option value="desc">Longest first</option>
+            </select>
+          </label>
+        </div>
+        <div class="summary" id="summary" aria-live="polite">Loading road reports…</div>
+        <div class="cards" id="roadCards" aria-live="polite"></div>
+        <p class="empty" id="emptyMessage" hidden>No road reports match your search. Try another search or filter.</p>
+        <p class="error" id="loadError" hidden>Road data could not be loaded. Please check that data.json exists and use Live Server or the published HTTPS website.</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="report">
+      <div class="section-heading">
+        <p class="eyebrow">Community input</p>
+        <h2>Report a road problem or update</h2>
+        <p>Suggestions are saved in this browser only. They are not automatically verified or added to the public research dataset.</p>
+      </div>
+      <form id="reportForm" novalidate>
+        <div class="form-grid">
+          <label for="roadName">Road name / nearby landmark *</label>
+          <input id="roadName" name="roadName" required minlength="3">
+          <label for="location">Specific location in Thimi Ward 3 *</label>
+          <input id="location" name="location" required minlength="3">
+          <label for="damageType">Damage type *</label>
+          <select id="damageType" name="damageType" required>
+            <option value="">Choose damage type</option>
+            <option>Potholes</option><option>Cracks</option><option>Uneven surface</option>
+            <option>Waterlogging</option><option>Broken edge</option><option>Other</option>
+          </select>
+          <label for="severity">Severity *</label>
+          <select id="severity" name="severity" required>
+            <option value="">Choose severity</option>
+            <option>Low</option><option>Medium</option><option>High</option>
+          </select>
+          <label for="details">Additional details *</label>
+          <textarea id="details" name="details" rows="4" required minlength="10"></textarea>
+        </div>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button type="submit">Save suggestion on this device</button>
+        <p class="form-success" id="formSuccess" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>Thimi Road Connect</strong> · SDG 11 · Thimi Ward No. 3, Madhyapur Thimi, Bhaktapur, Nepal</p>
+      <p>BIT60124 Web Technology · Assignment 1 · Phoenix College of Management</p>
+      <p>Student: [Add your name] · Roll No.: [Add your roll number]</p>
+    </div>
+  </footer>
+</body>
+</html>
