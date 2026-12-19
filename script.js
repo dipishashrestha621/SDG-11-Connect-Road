@@ -38,7 +38,7 @@ const render = () => {
     return `
       <article class="road-card">
         <h3>${escapeHTML(record.roadName)}</h3>
-        <p class="card-meta">${escapeHTML(record.location)} · Ward ${escapeHTML(record.ward)}</p>
+        <p class="card-meta">${escapeHTML(record.location)} · Tole: ${escapeHTML(record.tole)}</p>
         <p><span class="tag ${severityClass}">${escapeHTML(record.condition)}</span></p>
         <p><strong>Damage:</strong> ${escapeHTML(record.damageType)}</p>
         <p><strong>Severity:</strong> ${escapeHTML(record.severity)}</p>
