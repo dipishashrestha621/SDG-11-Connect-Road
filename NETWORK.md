@@ -3,44 +3,45 @@
 Complete this file only after publishing and testing your own live GitHub Pages website. Do not guess status codes, headers or DNS output.
 
 ## 1. Live page URL
-[Paste your actual HTTPS GitHub Pages URL]
+[https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/]
 
 ## 2. URL anatomy
 - Scheme: `https`
-- Host: [actual host]
-- Path: [actual path]
-- Query string: [none, or actual query]
+- Host: [romanshadevi433-ux.github.io]
+- Path: [/SDG-11-Connect-Road/]
+- Query string: [none]
 
 ## 3. Page request
-- Request URL: [copy from Chrome DevTools]
-- Method: [actual method]
-- Status code: [actual status]
-- Screenshot: `screenshots/page-request.png`
+- Request URL: [https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/]
+- Method: [GET]
+- Status code: [304 Not Modified]
+![Thimi Road Connect Website Screenshot](screenshot/(page request.png))
 
 ## 4. data.json request
-- Request URL: [copy from Chrome DevTools]
-- Method: [actual method]
-- Status code: [actual status]
-- Screenshot: `screenshots/data-json-request.png`
+- Request URL: [https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/data.json]
+- Method: [GET]
+- Status code: [200 OK (from disk cache)]
+- ![Thimi Road Connect Website Screenshot](screenshot/(data.json.png))
 
 ## 5. Response headers
 Record three actual response headers and explain their meanings.
 
 | Header | Actual value | Meaning |
 |---|---|---|
-| Content-Type | [actual value] | Describes the response media type. |
-| Cache-Control | [actual value] | Gives caching instructions. |
-| ETag or Last-Modified | [actual value] | Helps identify whether a resource has changed. |
+| Content-Type | [application/json; charset=utf-8] | Describes the response media type. |
+| Cache-Control | [max-age=600] | Gives caching instructions. |
+| ETag or Last-Modified | ["6b263162-3"] | Helps identify whether a resource has changed. |
 
 ## 6. Second load
-[Describe what DevTools actually shows: 304, 200 from cache, or another result.]
+[After the reload the status changed to 304 and size became 0.1kb]
 
-Screenshot: `screenshots/second-load.png`
+![Thimi Road Connect Website Screenshot](screenshot/(reload.png))
 
 ## 7. DNS lookup
-Run `nslookup YOUR-USERNAME.github.io` and paste the actual terminal output here.
+'nslookup romanshadevi433-ux.github.io'
 
-Screenshot: `screenshots/nslookup.png`
+![Thimi Road Connect Website Screenshot](screenshot/(nslookup.png))
+
 
 ## 8. Static or dynamic?
-Explain your conclusion. GitHub Pages serves static files, while JavaScript can make the page interactive in the browser. The final explanation should describe your implementation accurately.
+Thimi Road Connect is a static website hosted using GitHub Pages. HTML, CSS and JavaScript files are delivered to the browser as static files. JavaScript makes the website interactive by allowing users to search, filter and sort road reports. The website also loads road information from data.json. Suggestions submitted through the form are saved in the user's browser rather than directly to a server database.

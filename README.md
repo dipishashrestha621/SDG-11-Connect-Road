@@ -13,8 +13,7 @@ A one-page road-condition information website developed using HTML5, CSS3 and Va
 - **Technologies:** HTML5, CSS3, JavaScript ES6+ and JSON
 - **Faculty:** Er. Newton Shahi Thakuri
 - **Session:** November 2026 – April 2027
-- **Student:** [Enter your name]
-- **Roll number:** [Enter your roll number]
+- **Student:** [Romansha Bhattarai]
 
 ## Overview
 
@@ -59,8 +58,8 @@ The assignment requires at least 15 genuine records collected through field visi
 
 Publish from the `main` branch and `/ (root)` in repository Settings → Pages. Add your actual repository and live website links after publishing.
 
-- **Repository:** [Add actual repository URL]
-- **Live website:** [Add actual GitHub Pages URL]
+- **Repository:** [https://github.com/romanshadevi433-ux/SDG-11-Connect-Road]
+- **Live website:** [https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/]
 
 ## Testing and submission checklist
 
