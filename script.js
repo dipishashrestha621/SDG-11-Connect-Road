@@ -16,46 +16,106 @@ const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => 
 
 const saveFavorites = () => localStorage.setItem("thimiRoadFavorites", JSON.stringify(favorites));
 
+
 const getVisibleRecords = () => {
   const query = searchInput.value.trim().toLowerCase();
   const condition = conditionFilter.value;
+
   let visible = roadRecords.filter((record) => {
-    const searchable = [record.roadName, record.location, record.condition, record.damageType,
-      record.severity, record.maintenanceStatus].join(" ").toLowerCase();
-    return searchable.includes(query) && (condition === "all" || record.condition === condition);
+    const searchable = [
+      record.tole,
+      record.damage,
+      record.severity,
+      record.maintenance
+    ].join(" ").toLowerCase();
+
+    return searchable.includes(query);
   });
 
-  if (sortSelect.value === "asc") visible.sort((a, b) => Number(a.damagedLength) - Number(b.damagedLength));
-  if (sortSelect.value === "desc") visible.sort((a, b) => Number(b.damagedLength) - Number(a.damagedLength));
+  if (sortSelect.value === "asc") {
+    visible.sort((a, b) =>
+      Number(a.damagedLength) - Number(b.damagedLength)
+    );
+  }
+
+  if (sortSelect.value === "desc") {
+    visible.sort((a, b) =>
+      Number(b.damagedLength) - Number(a.damagedLength)
+    );
+  }
+
   return visible;
 };
 
+
+
 const render = () => {
   const visible = getVisibleRecords();
+
   cardsContainer.innerHTML = visible.map((record) => {
     const isFavorite = favorites.includes(record.id);
-    const severityClass = record.condition === "Good" ? "good" : (record.condition === "Damaged" || record.condition === "Severely damaged" ? "bad" : "");
+
+    const severityClass =
+      record.condition === "Good"
+        ? "good"
+        : (record.condition === "Damaged" ||
+           record.condition === "Severely damaged" ? "bad" : "");
+
     return `
       <article class="road-card">
-        <h3>${escapeHTML(record.roadName)}</h3>
-        <p class="card-meta">${escapeHTML(record.location)} · Tole: ${escapeHTML(record.tole)}</p>
-        <p><span class="tag ${severityClass}">${escapeHTML(record.condition)}</span></p>
-        <p><strong>Damage:</strong> ${escapeHTML(record.damageType)}</p>
+        <h3>${escapeHTML(record.tole)}</h3>
+
+        <p class="card-meta">
+          Tole: ${escapeHTML(record.tole)}
+        </p>
+
+        <p>
+          <span class="tag ${severityClass}">
+            ${escapeHTML(record.condition)}
+          </span>
+        </p>
+
+        <p><strong>Damage:</strong> ${escapeHTML(record.damage)}</p>
+
         <p><strong>Severity:</strong> ${escapeHTML(record.severity)}</p>
-        <p><strong>Damaged length:</strong> ${escapeHTML(record.damagedLength)} m</p>
-        <p><strong>Maintenance:</strong> ${escapeHTML(record.maintenanceStatus)}</p>
-        <p class="card-meta">Last checked: ${escapeHTML(record.lastChecked)}</p>
-        <button class="favorite" type="button" data-favorite-id="${escapeHTML(record.id)}" aria-pressed="${isFavorite}">
+
+        <p><strong>Damaged length:</strong>
+          ${escapeHTML(record.damagedLength)} m
+        </p>
+
+        <p><strong>Maintenance:</strong>
+          ${escapeHTML(record.maintenance)}
+        </p>
+
+        <p class="card-meta">
+          Last checked: ${escapeHTML(record.lastChecked)}
+        </p>
+
+        <button class="favorite" type="button"
+          data-favorite-id="${escapeHTML(record.id)}"
+          aria-pressed="${isFavorite}">
           ${isFavorite ? "Remove favourite" : "Save favourite"}
         </button>
-      </article>`;
+      </article>
+    `;
   }).join("");
 
   emptyMessage.hidden = visible.length !== 0;
-  const damagedCount = visible.filter((record) => record.condition === "Damaged" || record.condition === "Severely damaged").length;
-  const totalLength = visible.reduce((total, record) => total + (Number(record.damagedLength) || 0), 0);
-  summary.textContent = `${visible.length} of ${roadRecords.length} road reports shown · ${damagedCount} damaged/severely damaged · ${totalLength} m combined recorded damaged length`;
+
+  const damagedCount = visible.filter(
+    record => record.condition !== "Good"
+  ).length;
+
+  const totalLength = visible.reduce(
+    (total, record) => total + (Number(record.damagedLength) || 0),
+    0
+  );
+
+  summary.textContent =
+    `${visible.length} of ${roadRecords.length} road reports shown · ` +
+    `${damagedCount} damaged roads · ${totalLength} m combined damaged length`;
 };
+
 
 const loadRoadData = async () => {
   try {
