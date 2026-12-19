@@ -34,49 +34,48 @@ document.addEventListener("DOMContentLoaded", () => {
 const getCondition = (record) => {
   const severity = String(record.severity || "").toLowerCase();
 
-  if (severity === "high") return "Severely damaged";
-  if (severity === "medium") return "Damaged";
-  if (severity === "low") return "Good";
+  if (severity === "high") return "Good";
+  if (severity === "medium") return "Fair";
+  if (severity === "low") return "Severe";
 
   return "Unknown";
 };
 
-  const getVisibleRecords = () => {
-    const query = (searchInput?.value || "").trim().toLowerCase();
-    const condition = conditionFilter?.value || "all";
+ const getVisibleRecords = () => {
+  const query = searchInput.value.trim().toLowerCase();
+  const condition = conditionFilter.value;
 
-    let visible = roadRecords.filter((record) => {
-      const searchable = [
-        record.tole,
-        record.damage,
-        record.severity,
-        record.maintenance,
-        record.lastChecked
-      ].join(" ").toLowerCase();
+  let visible = roadRecords.filter((record) => {
+    const searchable = [
+      record.tole,
+      record.damage,
+      record.severity,
+      record.maintenance,
+      getCondition(record)
+    ].join(" ").toLowerCase();
 
-      const matchesSearch = searchable.includes(query);
+    const matchesSearch = searchable.includes(query);
 
-      const matchesCondition =
-        condition === "all" ||
-        getCondition(record) === condition;
+    const matchesCondition =
+      condition === "all" || getCondition(record) === condition;
 
-      return matchesSearch && matchesCondition;
-    });
+    return matchesSearch && matchesCondition;
+  });
 
-    if (sortSelect?.value === "asc") {
-      visible.sort((a, b) =>
-        Number(a.damagedLength) - Number(b.damagedLength)
-      );
-    }
+  if (sortSelect.value === "asc") {
+    visible.sort((a, b) =>
+      Number(a.damagedLength) - Number(b.damagedLength)
+    );
+  }
 
-    if (sortSelect?.value === "desc") {
-      visible.sort((a, b) =>
-        Number(b.damagedLength) - Number(a.damagedLength)
-      );
-    }
+  if (sortSelect.value === "desc") {
+    visible.sort((a, b) =>
+      Number(b.damagedLength) - Number(a.damagedLength)
+    );
+  }
 
-    return visible;
-  };
+  return visible;
+};
 
   const render = () => {
     if (!cardsContainer) {
