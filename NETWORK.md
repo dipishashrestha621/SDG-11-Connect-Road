@@ -15,13 +15,13 @@ Complete this file only after publishing and testing your own live GitHub Pages 
 - Request URL: [https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/]
 - Method: [GET]
 - Status code: [304 Not Modified]
-![Thimi Road Connect Website Screenshot](screenshot/(page request.png))
+![Thimi Road Connect Website Screenshot](screenshot/page request.png)
 
 ## 4. data.json request
 - Request URL: [https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/data.json]
 - Method: [GET]
 - Status code: [200 OK (from disk cache)]
-- ![Thimi Road Connect Website Screenshot](screenshot/(data.json.png))
+- ![Thimi Road Connect Website Screenshot](screenshot/data.json.png)
 
 ## 5. Response headers
 Record three actual response headers and explain their meanings.
@@ -35,12 +35,12 @@ Record three actual response headers and explain their meanings.
 ## 6. Second load
 [After the reload the status changed to 304 and size became 0.1kb]
 
-![Thimi Road Connect Website Screenshot](screenshot/(reload.png))
+![Thimi Road Connect Website Screenshot](screenshot/reload.png)
 
 ## 7. DNS lookup
 'nslookup romanshadevi433-ux.github.io'
 
-![Thimi Road Connect Website Screenshot](screenshot/(nslookup.png))
+![Thimi Road Connect Website Screenshot](screenshot/nslookup.png)
 
 
 ## 8. Static or dynamic?
