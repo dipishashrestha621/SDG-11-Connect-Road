@@ -58,8 +58,8 @@ The assignment requires at least 15 genuine records collected through field visi
 
 Publish from the `main` branch and `/ (root)` in repository Settings → Pages. Add your actual repository and live website links after publishing.
 
-- **Repository:** [https://github.com/romanshadevi433-ux/SDG-11-Connect-Road]
-- **Live website:** [https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/]
+- **Repository:** [https://github.com/dipishashrestha621/SDG-11-Connect-Road]
+- **Live website:** [https://dipishashrestha621.github.io/SDG-11-Connect-Road/]
 
 
 ## Google Lighthouse Report

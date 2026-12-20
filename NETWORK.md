@@ -3,7 +3,7 @@
 Complete this file only after publishing and testing your own live GitHub Pages website. Do not guess status codes, headers or DNS output.
 
 ## 1. Live page URL
-[https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/]
+[https://dipishashrestha621.github.io/SDG-11-Connect-Road/]
 
 ## 2. URL anatomy
 - Scheme: `https`
@@ -12,13 +12,13 @@ Complete this file only after publishing and testing your own live GitHub Pages 
 - Query string: [none]
 
 ## 3. Page request
-- Request URL: [https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/]
+- Request URL: [https://dipishashrestha621.github.io/SDG-11-Connect-Road/]
 - Method: [GET]
 - Status code: [304 Not Modified]
 ![Thimi Road Connect Website Screenshot](screenshot/page request.png)
 
 ## 4. data.json request
-- Request URL: [https://romanshadevi433-ux.github.io/SDG-11-Connect-Road/data.json]
+- Request URL: [https://dipishashrestha621.github.io/SDG-11-Connect-Road/data.json]
 - Method: [GET]
 - Status code: [200 OK (from disk cache)]
 - ![Thimi Road Connect Website Screenshot](screenshot/data.json.png)
