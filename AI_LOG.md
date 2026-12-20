@@ -5,8 +5,8 @@
 - **SDG:** SDG 11 – Sustainable Cities and Communities
 - **Topic:** Road Conditions and Damaged Roads
 - **Study Area:** Thimi Ward No. 3, Madhyapur Thimi, Bhaktapur, Nepal
-- **Student:** Romansha Bhattarai
-- **Course:** BIT60124 Web Technology – Assignment 1
+- **Student:** Dipisha Shrestha
+- **Course:**  Web Technology – Assignment 1
 
 ## 1. AI Assistance Record
 

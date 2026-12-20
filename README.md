@@ -11,8 +11,7 @@ A one-page road-condition information website developed using HTML5, CSS3 and Va
 - **Topic:** Road Conditions and Damaged Roads
 - **Area:** Thimi Ward No. 3, Madhyapur Thimi Municipality, Bhaktapur, Bagmati Province, Nepal
 - **Technologies:** HTML5, CSS3, JavaScript ES6+ and JSON
-- **Faculty:** Er. Newton Shahi Thakuri
-- **Session:** November 2026 – April 2027
+- **Faculty:**  Newton Shahi Thakuri
 - **Student:** [Dipisha Shrestha]
 
 ## Overview
@@ -31,17 +30,6 @@ Thimi Road Connect organizes locally observed information about road conditions 
 - Validated road-problem suggestion form.
 - Event delegation for favourite actions.
 - Responsive layout using Flexbox and CSS Grid.
-
-## Data collection
-
-The assignment requires at least 15 genuine records collected through field visits, observations, measurements or reliable enquiries. `data.json` is intentionally an empty array in this starter project. Replace it with verified field data and document each record in `sources.md`. Do not submit invented or assumed observations.
-
-## Run locally
-
-1. Open this folder in VS Code.
-2. Use the Live Server extension.
-3. Open `index.html` with Live Server.
-4. Do not open the file directly with a `file://` URL because `fetch()` generally cannot load the JSON file that way.
 
 ## Files
 
