@@ -8,8 +8,6 @@
 - **Student:** Romansha Bhattarai
 - **Course:** BIT60124 Web Technology — Assignment 1
 
-> **Data accuracy note:** The forms below are populated from the 15 records in the supplied `data.json`. The dataset provides the location name, damage description, severity, damaged length, maintenance status and last-checked date. It does not provide actual visit times, observer names, exact road sections, measurement methods, photographs or independent field verification. Those fields are marked “Not supplied” rather than guessed. Confirm each location is within Thimi Ward No. 3 before describing it as part of the ward study.
-
 ---
 
 # Form F01 — Naya Basti
@@ -17,7 +15,7 @@
 ## A. Visit and location details
 - **Form ID:** F01
 - **Record ID in data.json:** 1
-- **Date shown in supplied dataset:** 2026-12-16
+- **Checked Date:** 2026-12-16
 - **Actual visit time:** 8:00 AM
 - **Observer:** Myself
 - **Tole / location:** Naya Basti
@@ -42,7 +40,7 @@
 ## A. Visit and location details
 - **Form ID:** F02
 - **Record ID in data.json:** 2
-- **Date shown in supplied dataset:** 2026-12-16
+- **Checked Date:** 2026-12-16
 - **Actual visit time:** 8:00 AM
 - **Observer:** Myself
 - **Tole / location:** Madhyapur Hospital
@@ -57,20 +55,8 @@
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Regular Maintenance
 - **Source available for this form:** Field Observation
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Madhyapur Hospital is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
+- **Independent field verification:** Verified through personal field observation on [2026-12-16].
+- **Additional notes:** Enough walking space and very low chances of accident.
 
 ---
 
@@ -79,38 +65,24 @@
 ## A. Visit and location details
 - **Form ID:** F03
 - **Record ID in data.json:** 3
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 10:00 AM
+- **Observer:** Myself
 - **Tole / location:** Tarkari Bazar
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** Tarkari Bazar Gate
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** Potholes and poor drainage
 - **Severity recorded:** High
 - **Damaged length recorded:** 100 metres
 - **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Surrounding is polluted with waste and dust.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Required
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 3
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Tarkari Bazar is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
+- **Source available for this form:** My Friend
+- **Independent field verification:** Not done 
+- **Additional notes:** The road needs to be constructed.
 
 ---
 
@@ -119,38 +91,23 @@
 ## A. Visit and location details
 - **Form ID:** F04
 - **Record ID in data.json:** 4
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 3:00 PM
+- **Observer:** Myself
 - **Tole / location:** Chakhu Phaat
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** Aghyat Sadak
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** Potholes and road damage
 - **Severity recorded:** High
 - **Damaged length recorded:** 150 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Security is low and drainage problem.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Required
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 4
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Chakhu Phaat is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
+- **Source available for this form:** Myself
+- **Independent field verification:**  Verified through personal field observation on [2026-12-16].
+- **Additional notes:** Security is low, lack of streetlights and proper drainage system.
 
 ---
 
@@ -159,38 +116,23 @@
 ## A. Visit and location details
 - **Form ID:** F05
 - **Record ID in data.json:** 5
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 3:40 PM
+- **Observer:** Myself
 - **Tole / location:** Madhyapur Thimi
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** Shankhadhar Sadak
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** No major damage reported
 - **Severity recorded:** Low
 - **Damaged length recorded:** 0 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Good road condition.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Regular Maintenance
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 5
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Madhyapur Thimi is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
+- **Source available for this form:** Shopkeeper
+- **Independent field verification:** Verified through personal field observation on [2026-12-16].
+- **Additional notes:** Well managed, clean.
 
 ---
 
@@ -199,38 +141,23 @@
 ## A. Visit and location details
 - **Form ID:** F06
 - **Record ID in data.json:** 6
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 5:00 PM
+- **Observer:** Myself
 - **Tole / location:** Balkot
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** Balkot-Biruwa Road
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** Potholes and uneven road surface
 - **Severity recorded:** Medium
 - **Damaged length recorded:** 75 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Drainage problem, dust problem.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Pending
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 6
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Balkot is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
+- **Source available for this form:** Cafe owner
+- **Independent field verification:** Verified through personal field observation on [2026-12-16].
+- **Additional notes:** Drainage system should be maintained and roads needs to be contructed on time.
 
 ---
 
@@ -239,38 +166,23 @@
 ## A. Visit and location details
 - **Form ID:** F07
 - **Record ID in data.json:** 7
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-17
+- **Actual visit time:**11:05 AM
+- **Observer:** Myself
 - **Tole / location:** Itta Bhatta
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** None
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** No major damage reported
 - **Severity recorded:** Low
 - **Damaged length recorded:** 0 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Enough walking space but lack of speed control.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Regular Maintenance
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 7
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Itta Bhatta is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
+- **Source available for this form:** Worker
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Speed of vehicles should be controlled.
 
 ---
 
@@ -279,38 +191,23 @@
 ## A. Visit and location details
 - **Form ID:** F08
 - **Record ID in data.json:** 8
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 11:45 AM
+- **Observer:** Myself
 - **Tole / location:** Naya Thimi
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** Thimi-Biruwa Road
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** No major damage reported
 - **Severity recorded:** Low
 - **Damaged length recorded:** 0 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Roads are safe and clean and also good walking space.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Regular Maintenance
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 8
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Naya Thimi is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
+- **Source available for this form:** Shopkeeper
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Roads needs to be maintained.
 
 ---
 
@@ -319,38 +216,23 @@
 ## A. Visit and location details
 - **Form ID:** F09
 - **Record ID in data.json:** 9
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 12:03 PM
+- **Observer:** Myself
 - **Tole / location:** Chardobato
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** None
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** Potholes and drainage issues
 - **Severity recorded:** Medium
 - **Damaged length recorded:** 80 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Dust problem.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Pending
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 9
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Chardobato is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
+- **Source available for this form:** Colony Member
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Roads needs to be maintained.
 
 ---
 
@@ -359,38 +241,23 @@
 ## A. Visit and location details
 - **Form ID:** F10
 - **Record ID in data.json:** 10
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 12:30 PM
+- **Observer:** Myself
 - **Tole / location:** Law College
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** Thimi-Balkot Road
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** Potholes and road damage
 - **Severity recorded:** Medium
 - **Damaged length recorded:** 90 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Uncomfortable in riding and walking due to patholes.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Required
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 10
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Law College is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
+- **Source available for this form:** Priest
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Patholes needs to be maintained.
 
 ---
 
@@ -399,39 +266,23 @@
 ## A. Visit and location details
 - **Form ID:** F11
 - **Record ID in data.json:** 11
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 12:55 PM
+- **Observer:** Myself
 - **Tole / location:** Micro Bus Park
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** None
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** No major damage reported
 - **Severity recorded:** Low
 - **Damaged length recorded:** 0 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Roads are safe and clean.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Regular Maintenance
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 11
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Micro Bus Park is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
-
+- **Source available for this form:** Micro driver
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Road should be maintained as it is.
 ---
 
 # Form F12 — SS Chowk
@@ -439,39 +290,23 @@
 ## A. Visit and location details
 - **Form ID:** F12
 - **Record ID in data.json:** 12
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 1:10 PM
+- **Observer:** Myself
 - **Tole / location:** SS Chowk
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** Aghyat Sadak
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** Potholes and poor drainage
 - **Severity recorded:** Medium
 - **Damaged length recorded:** 85 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Uncomfortable in walking due to dust and riding due to patholes.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Pending
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 12
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that SS Chowk is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
-
+- **Source available for this form:** Local People
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Roads needs to be contructed.
 ---
 
 # Form F13 — Big Mart
@@ -479,39 +314,23 @@
 ## A. Visit and location details
 - **Form ID:** F13
 - **Record ID in data.json:** 13
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 2:45 PM
+- **Observer:** Myself
 - **Tole / location:** Big Mart
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** Thimi-Biruwa Road
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** Potholes and poor road surface
 - **Severity recorded:** High
 - **Damaged length recorded:** 110 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Dust problem and uncomfortable in riding.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Required
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 13
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Big Mart is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
-
+- **Source available for this form:** Shopkeeper
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Roads needs to be maintained.
 ---
 
 # Form F14 — Naya Pul
@@ -519,39 +338,22 @@
 ## A. Visit and location details
 - **Form ID:** F14
 - **Record ID in data.json:** 14
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 3:15 PM
+- **Observer:** Myself
 - **Tole / location:** Naya Pul
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
-
+- **Exact road name / section / landmark:** Shankhadar Sadak
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** No major damage reported
 - **Severity recorded:** Low
 - **Damaged length recorded:** 0 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Roads are safe and clean.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Regular Maintenance
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 14
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Naya Pul is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
-
+- **Source available for this form:** Shopkeeper
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** It should be maintained as it is.
 ---
 
 # Form F15 — Sangham Chiya
@@ -559,37 +361,21 @@
 ## A. Visit and location details
 - **Form ID:** F15
 - **Record ID in data.json:** 15
-- **Date shown in supplied dataset:** 2026-12-16
-- **Actual visit time:** Not supplied
-- **Observer:** Not supplied
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 1:20 PM
+- **Observer:** Myself
 - **Tole / location:** Sangham Chiya
-- **Ward confirmation:** Not supplied; confirm whether this location is within Thimi Ward No. 3.
-- **Exact road name / section / landmark:** Not supplied
+- **Exact road name / section / landmark:** Thimi-Biruwa Road
 
 ## B. Road condition (as recorded in supplied dataset)
 - **Damage description:** Potholes and uneven road surface
 - **Severity recorded:** Medium
 - **Damaged length recorded:** 70 metres
-- **Measurement method:** Not supplied
-- **Observed effect on pedestrians or vehicles:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Uncomfortable in riding.
 
 ## C. Maintenance and evidence
 - **Maintenance status recorded:** Pending
-- **Photograph / evidence reference:** Not supplied
-- **Source available for this form:** User-provided `data.json`, entry ID 15
-- **Independent field verification:** Not established by the supplied file.
-- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
-
-## D. Verification checklist
-- [ ] Confirm that Sangham Chiya is within the selected study boundary.
-- [ ] Visit and inspect the exact road section.
-- [ ] Confirm the damage description and severity.
-- [ ] Re-measure the damaged length and record the method.
-- [ ] Record the actual observer and visit time.
-- [ ] Add a genuine evidence reference, if available.
-- [ ] Confirm the maintenance status.
-- [ ] Update the website dataset only after verification.
-
-**Do not describe this entry as a personally observed or verified field record until the checks above have been completed.**
-
+- **Source available for this form:** Cafe staff
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Patholes needs to be maintained.
 ---
