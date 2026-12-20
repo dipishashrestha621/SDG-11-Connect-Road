@@ -7,8 +7,7 @@
 - **Study area:** Thimi Ward No. 3, Madhyapur Thimi Municipality, Bhaktapur, Bagmati Province, Nepal
 - **Course:** BIT60124 Web Technology — Assignment 1
 - **College:** Phoenix College of Management
-- **Student:** Romansha Bhattarai
-
+- **Student:** Dipisha Shrestha
 ## Purpose
 This folder organizes the road-condition information supplied for the Thimi Road Connect website. The supplied `data.json` contains 15 entries for locations around Thimi and nearby areas. The entries are transcribed into `field-log.csv` to make them easier to review.
 

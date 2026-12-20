@@ -13,7 +13,7 @@ A one-page road-condition information website developed using HTML5, CSS3 and Va
 - **Technologies:** HTML5, CSS3, JavaScript ES6+ and JSON
 - **Faculty:** Er. Newton Shahi Thakuri
 - **Session:** November 2026 – April 2027
-- **Student:** [Romansha Bhattarai]
+- **Student:** [Dipisha Shrestha]
 
 ## Overview
 
