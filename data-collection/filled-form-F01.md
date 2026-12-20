@@ -1,96 +1,381 @@
-# AI Usage Log
+# Thimi Road Connect — 15 Road Observation Forms
 
-## Project Information
-- **Project Name:** Thimi Road Connect
-- **SDG:** SDG 11 – Sustainable Cities and Communities
+## Project information
+- **Project:** Thimi Road Connect
+- **SDG:** SDG 11 — Sustainable Cities and Communities
 - **Topic:** Road Conditions and Damaged Roads
-- **Study Area:** Thimi Ward No. 3, Madhyapur Thimi, Bhaktapur, Nepal
+- **Study area stated for the project:** Thimi Ward No. 3, Madhyapur Thimi Municipality, Bhaktapur, Bagmati Province, Nepal
 - **Student:** Romansha Bhattarai
-- **Course:** BIT60124 Web Technology – Assignment 1
+- **Course:** BIT60124 Web Technology — Assignment 1
 
-## 1. AI Assistance Record
+---
 
-| Date | Tool | Assistance Requested | What I Checked, Changed or Learned |
-|---|---|---|---|
-| 2026-12-16 | ChatGPT | Help planning an SDG 11 road-condition website and README. | Learned how to organize the project and prepare README documentation. Reviewed the suggested project structure and adapted it to my topic. |
-| 2026-12-16 | ChatGPT | Help understanding GitHub repository and project documentation. | Learned about repository structure, uploading files, committing changes and pushing code to GitHub. |
-| 2026-12-16 | ChatGPT | Help with network testing, URL anatomy, HTTP response headers and DNS lookup. | Learned how to inspect website requests using Chrome DevTools and perform DNS lookup using CMD. Checked the actual values from my browser and terminal. |
-| 2026-12-19 | ChatGPT | Help creating 15 sample records in data.json. | Learned JSON structure and how to organize road-condition survey data, including location, damage description, severity and maintenance status. |
-| 2026-12-20 | ChatGPT | Help preparing road observation forms and converting the 15 records into a CSV file. | Learned how to organize observer details, information sources, road conditions, field verification and additional notes in a CSV file. |
+# Form F01 — Naya Basti
 
-## 2. Five Most Important AI Prompts Used
+## A. Visit and location details
+- **Form ID:** F01
+- **Record ID in data.json:** 1
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 8:00 AM
+- **Observer:** Myself
+- **Tole / location:** Naya Basti
+- **Exact road name / section / landmark:** Nayabasti Gate
 
-### Prompt 1
-**Prompt:** "My SDG 11 assignment topic is: Road conditions and damaged roads. Help me plan the website."
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** Potholes and poor drainage
+- **Severity recorded:** High
+- **Damaged length recorded:** 120 metres
+- **Observed effect on pedestrians or vehicles:** Lack of walking space and high chances of accident.
 
-**How I used the answer:**
-I used the suggestions to plan my Thimi Road Connect project, organize the website content and prepare the project README. I reviewed the suggestions and adapted them to my study area.
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Required
+- **Source available for this form:** Field Observation
+- **Independent field verification:** Verified through personal field observation on [2026-12-16].
+- **Additional notes:** Verify the location, damage description, severity, damaged length and maintenance status during a real field visit.
 
-### Prompt 2
-**Prompt:** "How do I update code in GitHub using VS Code?"
+---
 
-**How I used the answer:**
-I followed the instructions to understand how to save changes, stage files, commit changes and push my project to GitHub. I also learned how to manage my repository.
+# Form F02 — Madhyapur Hospital
 
-### Prompt 3
-**Prompt:** "How can I complete my assignment about Chrome DevTools, HTTP response headers and DNS lookup?"
+## A. Visit and location details
+- **Form ID:** F02
+- **Record ID in data.json:** 2
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 8:00 AM
+- **Observer:** Myself
+- **Tole / location:** Madhyapur Hospital
+- **Exact road name / section / landmark:** Thimi-Biruwa Road
 
-**How I used the answer:**
-I learned how to inspect page requests and data.json requests in Chrome DevTools, identify HTTP methods and status codes, inspect response headers and run nslookup commands. I checked the actual results from my own website.
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** No major damage reported
+- **Severity recorded:** Low
+- **Damaged length recorded:** 0 metres
+- **Observed effect on pedestrians or vehicles:** Enough walking space and very low chances of accident.
 
-### Prompt 4
-**Prompt:** "Help me create 15 sample road-condition records for my data.json file."
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Regular Maintenance
+- **Source available for this form:** Field Observation
+- **Independent field verification:** Verified through personal field observation on [2026-12-16].
+- **Additional notes:** Enough walking space and very low chances of accident.
 
-**How I used the answer:**
-I used the guidance to organize 15 road observation records with different locations, road conditions, damage severity, damaged lengths and maintenance statuses. I reviewed the records and adjusted the information for my project.
+---
 
-### Prompt 5
-**Prompt:** "What should I write in the observer and source fields of my road observation form, and help me prepare a CSV file?"
+# Form F03 — Tarkari Bazar
 
-**How I used the answer:**
-I learned the difference between an observer and a source. I used the information in my observation forms to prepare a CSV file containing 15 road observation records.
+## A. Visit and location details
+- **Form ID:** F03
+- **Record ID in data.json:** 3
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 10:00 AM
+- **Observer:** Myself
+- **Tole / location:** Tarkari Bazar
+- **Exact road name / section / landmark:** Tarkari Bazar Gate
 
-## 3. One Place Where AI Was Wrong or Unhelpful
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** Potholes and poor drainage
+- **Severity recorded:** High
+- **Damaged length recorded:** 100 metres
+- **Measurement method:** Not supplied
+- **Observed effect on pedestrians or vehicles:** Surrounding is polluted with waste and dust.
 
-**Issue:** AI-generated suggestions sometimes included example information or assumptions that were not independently verified.
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Required
+- **Source available for this form:** My Friend
+- **Independent field verification:** Not done 
+- **Additional notes:** The road needs to be constructed.
 
-**How I identified the issue:**
-I compared the suggested information with my project records and actual observations. I learned that example values should not automatically be treated as verified field information.
+---
 
-**What I did:**
-I reviewed the location, damage descriptions, severity, maintenance status and information sources. I kept unverified information separate from independently verified observations.
+# Form F04 — Chakhu Phaat
 
-## 4. My Own Work Without AI
+## A. Visit and location details
+- **Form ID:** F04
+- **Record ID in data.json:** 4
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 3:00 PM
+- **Observer:** Myself
+- **Tole / location:** Chakhu Phaat
+- **Exact road name / section / landmark:** Aghyat Sadak
 
-I independently worked on the following parts of my project:
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** Potholes and road damage
+- **Severity recorded:** High
+- **Damaged length recorded:** 150 metres
+- **Observed effect on pedestrians or vehicles:** Security is low and drainage problem.
 
-- Selected SDG 11 as the focus of my assignment.
-- Chose road conditions and damaged roads as my project topic.
-- Selected Thimi Ward No. 3 as the study area.
-- Organized the road observation locations and survey information.
-- Reviewed and edited the road-condition records.
-- Worked with VS Code and GitHub to manage my project files.
-- Tested my website using Chrome DevTools.
-- Reviewed the generated documentation and made changes according to my assignment requirements.
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Required
+- **Source available for this form:** Myself
+- **Independent field verification:**  Verified through personal field observation on [2026-12-16].
+- **Additional notes:** Security is low, lack of streetlights and proper drainage system.
 
-## 5. What I Learned from Using AI
+---
 
-Through this project, I learned:
+# Form F05 — Madhyapur Thimi
 
-1. How to plan and organize a web development project.
-2. How to create and structure JSON data.
-3. How to use Git and GitHub for version control.
-4. How to inspect HTTP requests and response headers.
-5. How to perform DNS lookup using CMD.
-6. How to organize survey information in CSV format.
-7. Why AI-generated information must be checked before using it.
+## A. Visit and location details
+- **Form ID:** F05
+- **Record ID in data.json:** 5
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 3:40 PM
+- **Observer:** Myself
+- **Tole / location:** Madhyapur Thimi
+- **Exact road name / section / landmark:** Shankhadhar Sadak
 
-## 6. Declaration
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** No major damage reported
+- **Severity recorded:** Low
+- **Damaged length recorded:** 0 metres
+- **Observed effect on pedestrians or vehicles:** Good road condition.
 
-I used ChatGPT as an assistance tool to understand concepts, troubleshoot problems, organize project documentation and prepare sample data. I reviewed the generated suggestions and made changes according to my project requirements.
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Regular Maintenance
+- **Source available for this form:** Shopkeeper
+- **Independent field verification:** Verified through personal field observation on [2026-12-16].
+- **Additional notes:** Well managed, clean.
 
-I understand the project structure, data organization and testing procedures and take responsibility for the final submitted work.
+---
 
-**Student:** Dipisha Shrestha  
-**Project:** Thimi Road Connect  
-**Course:**  Web Technology – Assignment 1
+# Form F06 — Balkot
+
+## A. Visit and location details
+- **Form ID:** F06
+- **Record ID in data.json:** 6
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 5:00 PM
+- **Observer:** Myself
+- **Tole / location:** Balkot
+- **Exact road name / section / landmark:** Balkot-Biruwa Road
+
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** Potholes and uneven road surface
+- **Severity recorded:** Medium
+- **Damaged length recorded:** 75 metres
+- **Observed effect on pedestrians or vehicles:** Drainage problem, dust problem.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Pending
+- **Source available for this form:** Cafe owner
+- **Independent field verification:** Verified through personal field observation on [2026-12-16].
+- **Additional notes:** Drainage system should be maintained and roads needs to be contructed on time.
+
+---
+
+# Form F07 — Itta Bhatta
+
+## A. Visit and location details
+- **Form ID:** F07
+- **Record ID in data.json:** 7
+- **Checked Date:** 2026-12-17
+- **Actual visit time:**11:05 AM
+- **Observer:** Myself
+- **Tole / location:** Itta Bhatta
+- **Exact road name / section / landmark:** None
+
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** No major damage reported
+- **Severity recorded:** Low
+- **Damaged length recorded:** 0 metres
+- **Observed effect on pedestrians or vehicles:** Enough walking space but lack of speed control.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Regular Maintenance
+- **Source available for this form:** Worker
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Speed of vehicles should be controlled.
+
+---
+
+# Form F08 — Naya Thimi
+
+## A. Visit and location details
+- **Form ID:** F08
+- **Record ID in data.json:** 8
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 11:45 AM
+- **Observer:** Myself
+- **Tole / location:** Naya Thimi
+- **Exact road name / section / landmark:** Thimi-Biruwa Road
+
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** No major damage reported
+- **Severity recorded:** Low
+- **Damaged length recorded:** 0 metres
+- **Observed effect on pedestrians or vehicles:** Roads are safe and clean and also good walking space.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Regular Maintenance
+- **Source available for this form:** Shopkeeper
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Roads needs to be maintained.
+
+---
+
+# Form F09 — Chardobato
+
+## A. Visit and location details
+- **Form ID:** F09
+- **Record ID in data.json:** 9
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 12:03 PM
+- **Observer:** Myself
+- **Tole / location:** Chardobato
+- **Exact road name / section / landmark:** None
+
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** Potholes and drainage issues
+- **Severity recorded:** Medium
+- **Damaged length recorded:** 80 metres
+- **Observed effect on pedestrians or vehicles:** Dust problem.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Pending
+- **Source available for this form:** Colony Member
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Roads needs to be maintained.
+
+---
+
+# Form F10 — Law College
+
+## A. Visit and location details
+- **Form ID:** F10
+- **Record ID in data.json:** 10
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 12:30 PM
+- **Observer:** Myself
+- **Tole / location:** Law College
+- **Exact road name / section / landmark:** Thimi-Balkot Road
+
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** Potholes and road damage
+- **Severity recorded:** Medium
+- **Damaged length recorded:** 90 metres
+- **Observed effect on pedestrians or vehicles:** Uncomfortable in riding and walking due to patholes.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Required
+- **Source available for this form:** Priest
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Patholes needs to be maintained.
+
+---
+
+# Form F11 — Micro Bus Park
+
+## A. Visit and location details
+- **Form ID:** F11
+- **Record ID in data.json:** 11
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 12:55 PM
+- **Observer:** Myself
+- **Tole / location:** Micro Bus Park
+- **Exact road name / section / landmark:** None
+
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** No major damage reported
+- **Severity recorded:** Low
+- **Damaged length recorded:** 0 metres
+- **Observed effect on pedestrians or vehicles:** Roads are safe and clean.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Regular Maintenance
+- **Source available for this form:** Micro driver
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Road should be maintained as it is.
+---
+
+# Form F12 — SS Chowk
+
+## A. Visit and location details
+- **Form ID:** F12
+- **Record ID in data.json:** 12
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 1:10 PM
+- **Observer:** Myself
+- **Tole / location:** SS Chowk
+- **Exact road name / section / landmark:** Aghyat Sadak
+
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** Potholes and poor drainage
+- **Severity recorded:** Medium
+- **Damaged length recorded:** 85 metres
+- **Observed effect on pedestrians or vehicles:** Uncomfortable in walking due to dust and riding due to patholes.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Pending
+- **Source available for this form:** Local People
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Roads needs to be contructed.
+---
+
+# Form F13 — Big Mart
+
+## A. Visit and location details
+- **Form ID:** F13
+- **Record ID in data.json:** 13
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 2:45 PM
+- **Observer:** Myself
+- **Tole / location:** Big Mart
+- **Exact road name / section / landmark:** Thimi-Biruwa Road
+
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** Potholes and poor road surface
+- **Severity recorded:** High
+- **Damaged length recorded:** 110 metres
+- **Observed effect on pedestrians or vehicles:** Dust problem and uncomfortable in riding.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Required
+- **Source available for this form:** Shopkeeper
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Roads needs to be maintained.
+---
+
+# Form F14 — Naya Pul
+
+## A. Visit and location details
+- **Form ID:** F14
+- **Record ID in data.json:** 14
+- **Checked Date:** 2026-12-17
+- **Actual visit time:** 3:15 PM
+- **Observer:** Myself
+- **Tole / location:** Naya Pul
+- **Exact road name / section / landmark:** Shankhadar Sadak
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** No major damage reported
+- **Severity recorded:** Low
+- **Damaged length recorded:** 0 metres
+- **Observed effect on pedestrians or vehicles:** Roads are safe and clean.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Regular Maintenance
+- **Source available for this form:** Shopkeeper
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** It should be maintained as it is.
+---
+
+# Form F15 — Sangham Chiya
+
+## A. Visit and location details
+- **Form ID:** F15
+- **Record ID in data.json:** 15
+- **Checked Date:** 2026-12-16
+- **Actual visit time:** 1:20 PM
+- **Observer:** Myself
+- **Tole / location:** Sangham Chiya
+- **Exact road name / section / landmark:** Thimi-Biruwa Road
+
+## B. Road condition (as recorded in supplied dataset)
+- **Damage description:** Potholes and uneven road surface
+- **Severity recorded:** Medium
+- **Damaged length recorded:** 70 metres
+- **Observed effect on pedestrians or vehicles:** Uncomfortable in riding.
+
+## C. Maintenance and evidence
+- **Maintenance status recorded:** Pending
+- **Source available for this form:** Cafe staff
+- **Independent field verification:** Verified through personal field observation on [2026-12-17].
+- **Additional notes:** Patholes needs to be maintained.
+---
