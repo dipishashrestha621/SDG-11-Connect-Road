@@ -66,7 +66,7 @@ Publish from the `main` branch and `/ (root)` in repository Settings → Pages. 
 
 The following screenshot shows the Lighthouse performance and quality audit of the Thimi Road Connect website.
 
-![Google Lighthouse Report](screenshots/lighthouse.png)
+![Google Lighthouse Report](screenshot/lighthouse.png)
 
 
 ## Testing and submission checklist
